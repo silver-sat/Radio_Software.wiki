@@ -3,6 +3,7 @@
 We're currently using this space to learn how to best use the Github wiki features.
 
 ## Radio Software Requirements
+[Radio Requirements Spreadsheet](https://docs.google.com/spreadsheets/d/1FAbzoUTPSk4jed_xPCMR1kgAkiJvAnprfJmEv7k3YYk/edit?usp=share_link)
 
 ## Radio Software Architecture
 
