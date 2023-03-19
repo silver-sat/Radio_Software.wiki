@@ -1,3 +1,5 @@
+[Radio Requirements Spreadsheet](https://docs.google.com/spreadsheets/d/1FAbzoUTPSk4jed_xPCMR1kgAkiJvAnprfJmEv7k3YYk/edit?usp=share_link)<br>
+
 ## These are the ‘Level 2’ requirements from the PDR
 
 1. Radio board shall provide an Internet connection to and from Avionics
