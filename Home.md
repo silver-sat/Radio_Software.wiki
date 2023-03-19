@@ -7,7 +7,7 @@ The Radio Software includes part of the Ground Station implementation, the remai
 
 ## Radio Software Requirements
 
-[Satellite Radio Requirements](/silver-sat/Radio_Software/Satellite Radio Requirements)
+[Satellite Radio Requirements](/silver-sat/Radio_Software/wiki/Satellite-Radio-Requirements)
 
 Radio requirements are split between the Satellite and the Ground Station.  Each are listed and analyzed on their respective pages.
 
