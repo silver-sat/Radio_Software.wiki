@@ -1,8 +1,12 @@
-Welcome to the Radio_Software wiki!
+# Welcome to the Radio_Software wiki!
 
 We're currently using this space to learn how to best use the Github wiki features.
 
-Below is a description of each repository:
+## Radio Software Requirements
+
+## Radio Software Architecture
+
+## Repositories
 
 [Arduino](https://github.com/silver-sat/Radio_Software/tree/main/Arduino)
 
