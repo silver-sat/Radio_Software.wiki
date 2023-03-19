@@ -7,7 +7,7 @@ The Radio Software includes part of the Ground Station implementation, the remai
 
 ## Radio Software Requirements
 [Radio Requirements Spreadsheet](https://docs.google.com/spreadsheets/d/1FAbzoUTPSk4jed_xPCMR1kgAkiJvAnprfJmEv7k3YYk/edit?usp=share_link)
-
+Radio requirements are split between the Satellite and the Ground Station.  Each are listed and analyzed on their respective pages.
 
 ## Radio Software Architecture
 
