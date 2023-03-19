@@ -5,8 +5,8 @@ We're currently using this space to learn how to best use the Github wiki featur
 The Radio Software includes part of the Ground Station implementation, the remainder being provided by Avionics.  See the architecture documents on the systems pages for how the system is partitioned.
 
 
-## Radio Software Requirements<br>
-[Radio Requirements Spreadsheet](https://docs.google.com/spreadsheets/d/1FAbzoUTPSk4jed_xPCMR1kgAkiJvAnprfJmEv7k3YYk/edit?usp=share_link)
+## Radio Software Requirements
+[Radio Requirements Spreadsheet](https://docs.google.com/spreadsheets/d/1FAbzoUTPSk4jed_xPCMR1kgAkiJvAnprfJmEv7k3YYk/edit?usp=share_link)<br>
 Radio requirements are split between the Satellite and the Ground Station.  Each are listed and analyzed on their respective pages.
 
 ## Radio Software Architecture
